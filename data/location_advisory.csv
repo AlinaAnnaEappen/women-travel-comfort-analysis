@@ -1,0 +1,11 @@
+location,time_of_visit,comfort_index,advisory
+Bus Stand,Day,4.05,Comfortable
+Bus Stand,Night,1.9,Use Caution
+Market,Day,4.72,Comfortable
+Market,Night,2.9,Use Caution
+Park,Day,4.28,Comfortable
+Park,Night,2.28,Use Caution
+Railway Station,Day,3.89,Moderately Comfortable
+Railway Station,Night,2.02,Use Caution
+Shopping Mall,Day,4.82,Comfortable
+Shopping Mall,Night,3.82,Moderately Comfortable

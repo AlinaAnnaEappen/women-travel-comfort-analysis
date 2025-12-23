@@ -1,0 +1,101 @@
+user_id,location,time_of_visit,lighting,crowd,transport,comfort,user_avg
+U01,Railway Station,Night,2.0,2.0,3.0,3.0,2.5
+U02,Railway Station,Night,1.0,1.0,2.0,2.0,1.5
+U03,Railway Station,Day,4.0,3.0,4.0,4.0,3.75
+U04,Railway Station,Day,5.0,4.0,4.0,5.0,4.5
+U05,Railway Station,Night,2.0,2.0,2.0,2.0,2.0
+U06,Railway Station,Night,3.0,3.0,3.0,3.0,3.0
+U07,Railway Station,Day,4.0,4.0,5.0,4.0,4.25
+U08,Railway Station,Day,3.0,3.0,4.0,4.0,3.5
+U09,Railway Station,Night,1.0,2.0,2.0,2.0,1.75
+U10,Railway Station,Night,2.0,1.0,3.0,2.0,2.0
+U11,Bus Stand,Night,2.0,2.0,2.0,2.0,2.0
+U12,Bus Stand,Day,4.0,4.0,4.0,5.0,4.25
+U13,Bus Stand,Day,3.0,3.0,3.0,4.0,3.25
+U14,Bus Stand,Night,1.0,1.0,2.0,1.0,1.25
+U15,Bus Stand,Night,2.0,2.0,2.0,2.0,2.0
+U16,Bus Stand,Day,4.0,5.0,4.0,5.0,4.5
+U17,Bus Stand,Day,5.0,4.0,5.0,5.0,4.75
+U18,Bus Stand,Night,2.0,2.0,3.0,3.0,2.5
+U19,Bus Stand,Night,1.0,2.0,2.0,2.0,1.75
+U20,Bus Stand,Day,4.0,4.0,4.0,4.0,4.0
+U21,Market,Day,5.0,4.0,5.0,5.0,4.75
+U22,Market,Day,4.0,4.0,4.0,4.0,4.0
+U23,Market,Night,3.0,3.0,3.0,3.0,3.0
+U24,Market,Night,2.0,3.0,2.0,3.0,2.5
+U25,Market,Day,5.0,5.0,5.0,5.0,5.0
+U26,Market,Day,4.0,5.0,4.0,5.0,4.5
+U27,Market,Night,3.0,3.0,3.0,3.0,3.0
+U28,Market,Night,2.0,2.0,3.0,2.0,2.25
+U29,Market,Day,5.0,4.0,5.0,5.0,4.75
+U30,Market,Night,3.0,3.0,4.0,3.0,3.25
+U31,Park,Day,5.0,3.0,4.0,5.0,4.25
+U32,Park,Day,4.0,3.0,4.0,4.0,3.75
+U33,Park,Night,3.0,2.0,3.0,3.0,2.75
+U34,Park,Night,2.0,2.0,2.0,2.0,2.0
+U35,Park,Day,5.0,4.0,5.0,5.0,4.75
+U36,Park,Day,4.0,4.0,4.0,4.0,4.0
+U37,Park,Night,2.0,3.0,3.0,3.0,2.75
+U38,Park,Night,3.0,3.0,3.0,3.0,3.0
+U39,Park,Day,5.0,4.0,4.0,5.0,4.5
+U40,Park,Night,2.0,2.0,2.0,2.0,2.0
+U41,Shopping Mall,Day,5.0,5.0,5.0,5.0,5.0
+U42,Shopping Mall,Day,4.0,4.0,5.0,4.0,4.25
+U43,Shopping Mall,Night,4.0,4.0,4.0,4.0,4.0
+U44,Shopping Mall,Night,3.0,3.0,4.0,3.0,3.25
+U45,Shopping Mall,Day,5.0,5.0,5.0,5.0,5.0
+U46,Shopping Mall,Night,4.0,4.0,4.0,4.0,4.0
+U47,Shopping Mall,Day,4.0,4.0,4.0,4.0,4.0
+U48,Shopping Mall,Night,3.0,3.0,3.0,3.0,3.0
+U49,Shopping Mall,Day,5.0,5.0,5.0,5.0,5.0
+U50,Shopping Mall,Night,4.0,4.0,4.0,4.0,4.0
+U51,Bus Stand,Day,4.0,4.0,4.0,4.0,4.0
+U52,Bus Stand,Night,2.0,2.0,2.0,2.0,2.0
+U53,Railway Station,Day,5.0,4.0,5.0,5.0,4.75
+U54,Railway Station,Night,2.0,2.0,3.0,2.0,2.25
+U55,Market,Day,5.0,4.0,5.0,5.0,4.75
+U56,Market,Night,3.0,3.0,3.0,3.0,3.0
+U57,Park,Day,4.0,4.0,4.0,4.0,4.0
+U58,Park,Night,2.0,2.0,2.0,2.0,2.0
+U59,Shopping Mall,Day,5.0,5.0,5.0,5.0,5.0
+U60,Shopping Mall,Night,4.0,4.0,4.0,4.0,4.0
+U61,Railway Station,Day,4.0,4.0,4.0,4.0,4.0
+U62,Railway Station,Night,2.0,2.0,2.0,2.0,2.0
+U63,Bus Stand,Day,4.0,3.0,4.0,4.0,3.75
+U64,Bus Stand,Night,1.0,2.0,2.0,2.0,1.75
+U65,Market,Day,5.0,5.0,5.0,5.0,5.0
+U66,Market,Night,3.0,3.0,3.0,3.0,3.0
+U67,Park,Day,5.0,4.0,5.0,5.0,4.75
+U68,Park,Night,2.0,2.0,3.0,2.0,2.25
+U69,Shopping Mall,Day,5.0,5.0,5.0,5.0,5.0
+U70,Shopping Mall,Night,4.0,4.0,4.0,4.0,4.0
+U71,Railway Station,Day,3.0,3.0,3.0,3.0,3.0
+U72,Railway Station,Night,1.0,1.0,2.0,1.0,1.25
+U73,Bus Stand,Day,4.0,4.0,4.0,4.0,4.0
+U74,Bus Stand,Night,2.0,2.0,2.0,2.0,2.0
+U75,Market,Day,5.0,4.0,5.0,5.0,4.75
+U76,Market,Night,3.0,3.0,3.0,3.0,3.0
+U77,Park,Day,4.0,4.0,4.0,4.0,4.0
+U78,Park,Night,2.0,2.0,2.0,2.0,2.0
+U79,Shopping Mall,Day,5.0,5.0,5.0,5.0,5.0
+U80,Shopping Mall,Night,4.0,4.0,4.0,4.0,4.0
+U81,Railway Station,Day,4.0,4.0,4.0,4.0,4.0
+U82,Railway Station,Night,2.0,2.0,3.0,2.0,2.25
+U83,Bus Stand,Day,4.0,4.0,4.0,4.0,4.0
+U84,Bus Stand,Night,2.0,2.0,2.0,2.0,2.0
+U85,Market,Day,5.0,5.0,5.0,5.0,5.0
+U86,Market,Night,3.0,3.0,3.0,3.0,3.0
+U87,Park,Day,5.0,4.0,5.0,5.0,4.75
+U88,Park,Night,2.0,2.0,2.0,2.0,2.0
+U89,Shopping Mall,Day,5.0,5.0,5.0,5.0,5.0
+U90,Shopping Mall,Night,4.0,4.0,4.0,4.0,4.0
+U91,Railway Station,Day,3.0,3.0,4.0,3.0,3.25
+U92,Railway Station,Night,2.0,1.0,2.0,2.0,1.75
+U93,Bus Stand,Day,4.0,4.0,4.0,4.0,4.0
+U94,Bus Stand,Night,1.0,2.0,2.0,2.0,1.75
+U95,Market,Day,5.0,4.0,5.0,5.0,4.75
+U96,Market,Night,3.0,3.0,3.0,3.0,3.0
+U97,Park,Day,4.0,4.0,4.0,4.0,4.0
+U98,Park,Night,2.0,2.0,2.0,2.0,2.0
+U99,Shopping Mall,Day,5.0,5.0,5.0,5.0,5.0
+U100,Shopping Mall,Night,4.0,4.0,4.0,4.0,4.0

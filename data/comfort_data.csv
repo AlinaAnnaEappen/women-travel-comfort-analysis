@@ -1,0 +1,110 @@
+user_id,location,time_of_visit,lighting,crowd,transport,comfort
+U01,Railway Station,Night,2,2,3,3
+U02,Railway Station,Night,1,1,2,2
+U03,Railway Station,Day,4,3,4,4
+U04,Railway Station,Day,5,4,4,5
+U05,Railway Station,Night,2,2,2,2
+U06,Railway Station,Night,3,3,3,3
+U07,Railway Station,Day,4,4,5,4
+U08,Railway Station,Day,3,3,4,4
+U09,Railway Station,Night,1,2,2,2
+U10,Railway Station,Night,2,1,3,2
+
+U11,Bus Stand,Night,2,2,2,2
+U12,Bus Stand,Day,4,4,4,5
+U13,Bus Stand,Day,3,3,3,4
+U14,Bus Stand,Night,1,1,2,1
+U15,Bus Stand,Night,2,2,2,2
+U16,Bus Stand,Day,4,5,4,5
+U17,Bus Stand,Day,5,4,5,5
+U18,Bus Stand,Night,2,2,3,3
+U19,Bus Stand,Night,1,2,2,2
+U20,Bus Stand,Day,4,4,4,4
+
+U21,Market,Day,5,4,5,5
+U22,Market,Day,4,4,4,4
+U23,Market,Night,3,3,3,3
+U24,Market,Night,2,3,2,3
+U25,Market,Day,5,5,5,5
+U26,Market,Day,4,5,4,5
+U27,Market,Night,3,3,3,3
+U28,Market,Night,2,2,3,2
+U29,Market,Day,5,4,5,5
+U30,Market,Night,3,3,4,3
+
+U31,Park,Day,5,3,4,5
+U32,Park,Day,4,3,4,4
+U33,Park,Night,3,2,3,3
+U34,Park,Night,2,2,2,2
+U35,Park,Day,5,4,5,5
+U36,Park,Day,4,4,4,4
+U37,Park,Night,2,3,3,3
+U38,Park,Night,3,3,3,3
+U39,Park,Day,5,4,4,5
+U40,Park,Night,2,2,2,2
+
+U41,Shopping Mall,Day,5,5,5,5
+U42,Shopping Mall,Day,4,4,5,4
+U43,Shopping Mall,Night,4,4,4,4
+U44,Shopping Mall,Night,3,3,4,3
+U45,Shopping Mall,Day,5,5,5,5
+U46,Shopping Mall,Night,4,4,4,4
+U47,Shopping Mall,Day,4,4,4,4
+U48,Shopping Mall,Night,3,3,3,3
+U49,Shopping Mall,Day,5,5,5,5
+U50,Shopping Mall,Night,4,4,4,4
+
+U51,Bus Stand,Day,4,4,4,4
+U52,Bus Stand,Night,2,2,2,2
+U53,Railway Station,Day,5,4,5,5
+U54,Railway Station,Night,2,2,3,2
+U55,Market,Day,5,4,5,5
+U56,Market,Night,3,3,3,3
+U57,Park,Day,4,4,4,4
+U58,Park,Night,2,2,2,2
+U59,Shopping Mall,Day,5,5,5,5
+U60,Shopping Mall,Night,4,4,4,4
+
+U61,Railway Station,Day,4,4,4,4
+U62,Railway Station,Night,2,2,2,2
+U63,Bus Stand,Day,4,3,4,4
+U64,Bus Stand,Night,1,2,2,2
+U65,Market,Day,5,5,5,5
+U66,Market,Night,3,3,3,3
+U67,Park,Day,5,4,5,5
+U68,Park,Night,2,2,3,2
+U69,Shopping Mall,Day,5,5,5,5
+U70,Shopping Mall,Night,4,4,4,4
+
+U71,Railway Station,Day,3,3,3,3
+U72,Railway Station,Night,1,1,2,1
+U73,Bus Stand,Day,4,4,4,4
+U74,Bus Stand,Night,2,2,2,2
+U75,Market,Day,5,4,5,5
+U76,Market,Night,3,3,3,3
+U77,Park,Day,4,4,4,4
+U78,Park,Night,2,2,2,2
+U79,Shopping Mall,Day,5,5,5,5
+U80,Shopping Mall,Night,4,4,4,4
+
+U81,Railway Station,Day,4,4,4,4
+U82,Railway Station,Night,2,2,3,2
+U83,Bus Stand,Day,4,4,4,4
+U84,Bus Stand,Night,2,2,2,2
+U85,Market,Day,5,5,5,5
+U86,Market,Night,3,3,3,3
+U87,Park,Day,5,4,5,5
+U88,Park,Night,2,2,2,2
+U89,Shopping Mall,Day,5,5,5,5
+U90,Shopping Mall,Night,4,4,4,4
+
+U91,Railway Station,Day,3,3,4,3
+U92,Railway Station,Night,2,1,2,2
+U93,Bus Stand,Day,4,4,4,4
+U94,Bus Stand,Night,1,2,2,2
+U95,Market,Day,5,4,5,5
+U96,Market,Night,3,3,3,3
+U97,Park,Day,4,4,4,4
+U98,Park,Night,2,2,2,2
+U99,Shopping Mall,Day,5,5,5,5
+U100,Shopping Mall,Night,4,4,4,4
